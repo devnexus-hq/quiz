@@ -1,0 +1,25 @@
+.take-quiz-question {
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0 0 14px;
+  color: var(--ink);
+}
+
+.take-choice {
+  cursor: pointer;
+}
+
+.take-choice input[type="text"] {
+  display: none;
+}
+
+.choice-input.take-choice.choice-selected {
+  border-color: var(--navy);
+  background: var(--paper-dim);
+}
+
+.choice-input.take-choice.choice-selected .choice-bubble {
+  border-color: var(--navy);
+  background: var(--navy);
+  color: var(--gold);
+}

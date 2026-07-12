@@ -1,0 +1,102 @@
+.quiz-meta-card {
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+.question-card {
+  padding: 22px;
+  margin-bottom: 16px;
+  border-left: 3px solid var(--gold);
+}
+
+.question-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.question-number {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+.choices-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.choice-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 8px 10px;
+  background: var(--paper);
+}
+
+.choice-input.choice-correct {
+  border-color: var(--green);
+  background: var(--green-bg);
+}
+
+.choice-bubble {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  min-width: 26px;
+  border-radius: 50%;
+  border: 1.5px solid var(--navy);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.78rem;
+  color: var(--navy);
+}
+
+.choice-correct .choice-bubble {
+  border-color: var(--green);
+  background: var(--green);
+  color: #fff;
+}
+
+.choice-input input[type="text"] {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 4px 0;
+}
+
+.choice-input input[type="text"]:focus {
+  outline: none;
+}
+
+.choice-correct-toggle {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.7rem;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.quiz-builder-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  padding-top: 12px;
+}
+
+@media (max-width: 640px) {
+  .choices-grid {
+    grid-template-columns: 1fr;
+  }
+}
